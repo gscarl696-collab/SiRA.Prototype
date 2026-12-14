@@ -1,0 +1,12 @@
+{
+  "name": "sira",
+  "version": "1.0.0",
+  "description": "Smart Interdependency & Risk Analysis. See who is waiting, and fix it today. A project delivery prototype for creative studios.",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,16 @@
+/* The click-along tutorial. Four dark walls leave one real part of the page open. */
+
+.wall { position: fixed; z-index: 50; background: rgb(16 18 23 / 58%); }
+.ring { position: fixed; z-index: 51; border-radius: 12px; box-shadow: 0 0 0 3px #7d97ff; pointer-events: none; }
+.bubble { position: fixed; z-index: 60; width: min(330px, calc(100vw - 24px)); padding: 18px 20px 16px; border-radius: 14px; background: var(--paper); box-shadow: var(--shadow); }
+.bubble-count { color: var(--soft); font-size: .86rem; font-weight: 600; }
+.bubble h2 { margin: 1px 0 6px; font-size: 1.25rem; letter-spacing: -.015em; }
+.bubble-ask { margin-top: 10px; padding: 8px 12px; border-radius: 8px; background: var(--blue-wash); color: var(--blue-dark); font-weight: 700; }
+.bubble-actions { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+.bubble-actions span { flex: 1; }
+.tour-mark { box-shadow: 0 0 0 3px var(--blue) !important; animation: call 1.3s ease-in-out infinite; }
+@keyframes call { 50% { box-shadow: 0 0 0 6px rgb(36 71 214 / 35%); } }
+
+@media (max-width: 760px) {
+  .bubble { padding: 14px 16px; }
+}
